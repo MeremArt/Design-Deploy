@@ -2,13 +2,15 @@
 // @flow strict
 import { isValidEmail } from "@/utils/check-email";
 import axios from "axios";
-import { useState } from "react";
+import ReCAPTCHA from "react-google-recaptcha";
+import { useRef, useState } from "react";
 import { TbMailForward } from "react-icons/tb";
 import { toast } from "react-toastify";
 
 function ContactForm() {
   const [error, setError] = useState({ email: false, required: false });
   const [isLoading, setIsLoading] = useState(false);
+  const recaptchaRef = useRef(null);
   const [userInput, setUserInput] = useState({
     name: "",
     email: "",
@@ -35,9 +37,15 @@ function ContactForm() {
 
     try {
       setIsLoading(true);
+      const recaptchaToken = await recaptchaRef.current?.executeAsync();
+      recaptchaRef.current?.reset();
+      if (!recaptchaToken) {
+        toast.error("Captcha verification failed. Please try again.");
+        return;
+      }
       const res = await axios.post(
-        `${process.env.NEXT_PUBLIC_APP_URL}/api/contact`,
-        userInput
+        "/api/contact",
+        { ...userInput, recaptchaToken }
       );
 
       toast.success("Message sent successfully!");
@@ -119,6 +127,11 @@ function ContactForm() {
             />
           </div>
           <div className="flex flex-col items-center gap-3">
+            <ReCAPTCHA
+              ref={recaptchaRef}
+              sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || ""}
+              size="invisible"
+            />
             {error.required && (
               <p className="text-sm text-red-400">All fields are required!</p>
             )}

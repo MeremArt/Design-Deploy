@@ -1,5 +1,6 @@
 // @flow strict
 import Link from "next/link";
+import ThemeToggle from "./theme-toggle";
 
 function Navbar() {
   return (
@@ -11,6 +12,7 @@ function Navbar() {
           </Link>
         </div>
 
+        <div className="flex items-center gap-2 md:gap-3">
         <ul
           className="mt-4 flex h-screen max-h-0 w-full flex-col items-start text-sm opacity-0 md:mt-0 md:h-auto md:max-h-screen md:w-auto md:flex-row md:space-x-1 md:border-0 md:opacity-100"
           id="navbar-default"
@@ -77,6 +79,8 @@ function Navbar() {
             </Link>
           </li>
         </ul>
+          <ThemeToggle />
+        </div>
       </div>
     </nav>
   );

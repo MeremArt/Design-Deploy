@@ -9,6 +9,26 @@ import { MdDownload } from "react-icons/md";
 import { RiContactsFill } from "react-icons/ri";
 import { SiLeetcode } from "react-icons/si";
 
+const certifications = [
+  { name: "AWS Certified Solutions Architect – Associate", detail: "SAA-C03 · Score 790", primary: true },
+  { name: "AWS Cloud Practitioner", detail: "Score 880" },
+  { name: "Microsoft Certified: Azure AI Fundamentals" },
+  { name: "AI Fluency for Educators", detail: "Anthropic" },
+];
+
+const engineerProfile = `const engineer = {
+  name: 'Ugo Franklin',
+  certifications: ['AWS Certified Solutions Architect – Associate (SAA-C03, 790)', 'AWS Cloud Practitioner (880)', 'Microsoft Certified: Azure AI Fundamentals', 'Anthropic AI Fluency for Educators'],
+  cloud: ['AWS', 'EC2', 'S3', 'Lambda', 'IAM', 'VPC', 'RDS'],
+  infrastructure: ['Docker', 'Linux', 'Terraform', 'CI/CD', 'Nginx'],
+  languages: ['Python', 'JavaScript', 'TypeScript', 'Rust'],
+  alsoBuilds: ['React', 'NextJS', 'NestJS', 'Solana', 'Anchor'],
+  buildsInPublic: 'meremlab.substack.com',
+  hireable: function () {
+    return this.certifications.length > 0 && this.cloud.length >= 5;
+  },
+};`;
+
 function HeroSection() {
   return (
     <section className="relative flex flex-col items-center justify-between py-4 lg:py-12">
@@ -29,7 +49,30 @@ function HeroSection() {
             <span className=" text-[#16f2b3]">{personalData.designation}</span>.
           </h1>
 
-          <div className="my-12 flex items-center gap-5">
+          <div className="mt-7 w-full max-w-xl rounded-xl border border-amber-400/40 bg-[#10172d]/80 p-4 shadow-lg shadow-amber-950/20">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-amber-300">
+              Credentials
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              {certifications.map((certification) => (
+                <div
+                  key={certification.name}
+                  className={`rounded-md border px-3 py-2 text-xs ${
+                    certification.primary
+                      ? "border-amber-400/70 bg-amber-400/10 text-amber-100"
+                      : "border-[#464c6a] bg-[#0d1224] text-[#d3d8e8]"
+                  }`}
+                >
+                  <span className="font-semibold">{certification.name}</span>
+                  {certification.detail && (
+                    <span className="ml-1 text-[#8b98a5]">· {certification.detail}</span>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="my-8 flex items-center gap-5">
             <Link
               href={personalData.github}
               target="_blank"
@@ -89,109 +132,9 @@ function HeroSection() {
             </div>
           </div>
           <div className="overflow-hidden border-t-[2px] border-indigo-900 px-4 lg:px-8 py-4 lg:py-8">
-            <code className="font-mono text-xs md:text-sm lg:text-base">
-              <div className="blink">
-                <span className="mr-2 text-pink-500">const</span>
-                <span className="mr-2 text-white">coder</span>
-                <span className="mr-2 text-pink-500">=</span>
-                <span className="text-gray-400">{"{"}</span>
-              </div>
-              <div>
-                <span className="ml-4 lg:ml-8 mr-2 text-white">name:</span>
-                <span className="text-gray-400">{`'`}</span>
-                <span className="text-amber-300">Ugo Franklin</span>
-                <span className="text-gray-400">{`',`}</span>
-              </div>
-              <div className="ml-4 lg:ml-8 mr-2">
-                <span className=" text-white">skills:</span>
-                <span className="text-gray-400">{`['`}</span>
-                <span className="text-amber-300">React</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">NextJS</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">Redux</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">Express</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">NestJS</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">MySql</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">MongoDB</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">Docker</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">AWS</span>
-                <span className="text-gray-400">{"',"}</span>
-                <span className="text-amber-300">Solana</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">Python</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">Rust</span>
-                <span className="text-gray-400">{"', '"}</span>
-                <span className="text-amber-300">Anchor</span>
-                <span className="text-gray-400">{"', '"}</span>
-              </div>
-              <div>
-                <span className="ml-4 lg:ml-8 mr-2 text-white">
-                  hardWorker:
-                </span>
-                <span className="text-orange-400">true</span>
-                <span className="text-gray-400">,</span>
-              </div>
-              <div>
-                <span className="ml-4 lg:ml-8 mr-2 text-white">
-                  quickLearner:
-                </span>
-                <span className="text-orange-400">true</span>
-                <span className="text-gray-400">,</span>
-              </div>
-              <div>
-                <span className="ml-4 lg:ml-8 mr-2 text-white">
-                  problemSolver:
-                </span>
-                <span className="text-orange-400">true</span>
-                <span className="text-gray-400">,</span>
-              </div>
-              <div>
-                <span className="ml-4 lg:ml-8 mr-2 text-green-400">
-                  hireable:
-                </span>
-                <span className="text-orange-400">function</span>
-                <span className="text-gray-400">{"() {"}</span>
-              </div>
-              <div>
-                <span className="ml-8 lg:ml-16 mr-2 text-orange-400">
-                  return
-                </span>
-                <span className="text-gray-400">{`(`}</span>
-              </div>
-              <div>
-                <span className="ml-12 lg:ml-24 text-cyan-400">this.</span>
-                <span className="mr-2 text-white">hardWorker</span>
-                <span className="text-amber-300">&amp;&amp;</span>
-              </div>
-              <div>
-                <span className="ml-12 lg:ml-24 text-cyan-400">this.</span>
-                <span className="mr-2 text-white">problemSolver</span>
-                <span className="text-amber-300">&amp;&amp;</span>
-              </div>
-              <div>
-                <span className="ml-12 lg:ml-24 text-cyan-400">this.</span>
-                <span className="mr-2 text-white">skills.length</span>
-                <span className="mr-2 text-amber-300">&gt;=</span>
-                <span className="text-orange-400">5</span>
-              </div>
-              <div>
-                <span className="ml-8 lg:ml-16 mr-2 text-gray-400">{`);`}</span>
-              </div>
-              <div>
-                <span className="ml-4 lg:ml-8 text-gray-400">{`};`}</span>
-              </div>
-              <div>
-                <span className="text-gray-400">{`};`}</span>
-              </div>
-            </code>
+            <pre className="overflow-x-auto whitespace-pre-wrap font-mono text-xs leading-6 text-[#d3d8e8] md:text-sm">
+              <code>{engineerProfile}</code>
+            </pre>
           </div>
         </div>
       </div>
