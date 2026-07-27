@@ -7,6 +7,8 @@ import { useRef, useState } from "react";
 import { TbMailForward } from "react-icons/tb";
 import { toast } from "react-toastify";
 
+const recaptchaSiteKey = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY;
+
 function ContactForm() {
   const [error, setError] = useState({ email: false, required: false });
   const [isLoading, setIsLoading] = useState(false);
@@ -37,6 +39,10 @@ function ContactForm() {
 
     try {
       setIsLoading(true);
+      if (!recaptchaSiteKey) {
+        toast.error("The contact form is not configured yet.");
+        return;
+      }
       const recaptchaToken = await recaptchaRef.current?.executeAsync();
       recaptchaRef.current?.reset();
       if (!recaptchaToken) {
@@ -127,11 +133,13 @@ function ContactForm() {
             />
           </div>
           <div className="flex flex-col items-center gap-3">
-            <ReCAPTCHA
-              ref={recaptchaRef}
-              sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || ""}
-              size="invisible"
-            />
+            {recaptchaSiteKey && (
+              <ReCAPTCHA
+                ref={recaptchaRef}
+                sitekey={recaptchaSiteKey}
+                size="invisible"
+              />
+            )}
             {error.required && (
               <p className="text-sm text-red-400">All fields are required!</p>
             )}
