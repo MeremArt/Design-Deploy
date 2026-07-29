@@ -1,48 +1,7 @@
-// @flow strict
 import Link from "next/link";
-import { CgGitFork } from "react-icons/cg";
-import { IoStar } from "react-icons/io5";
 
 function Footer() {
-  return (
-    <div className="relative border-t bg-[#0d1224] border-[#353951] text-white">
-      <div className="mx-auto px-6 sm:px-12 lg:max-w-[70rem] xl:max-w-[76rem] 2xl:max-w-[92rem] py-6 lg:py-10">
-        <div className="flex justify-center -z-40">
-          <div className="absolute top-0 h-[1px] w-1/2  bg-gradient-to-r from-transparent via-violet-500 to-transparent"></div>
-        </div>
-        <div className="flex flex-col md:flex-row items-center justify-between">
-          <p className="text-sm">
-            © Developer Portfolio by{" "}
-            <Link
-              target="_blank"
-              href="https://www.linkedin.com/in/chinemerem-ugo-23910916b/"
-              className="text-[#16f2b3]"
-            >
-              Ugo Franklin
-            </Link>
-          </p>
-          <div className="flex items-center gap-5">
-            <Link
-              target="_blank"
-              href="https://github.com/meremart"
-              className="flex items-center gap-2 uppercase hover:text-[#16f2b3]"
-            >
-              <IoStar />
-              <span>Star</span>
-            </Link>
-            <Link
-              target="_blank"
-              href="https://github.com/said7388/developer-portfolio/fork"
-              className="flex items-center gap-2 uppercase hover:text-[#16f2b3]"
-            >
-              <CgGitFork />
-              <span>Fork</span>
-            </Link>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+  return <footer className="site-footer"><div><p className="site-footer__mark">merem<span>lab</span></p><p>Cloud infrastructure, product engineering, and the notes behind the work.</p></div><div className="site-footer__links"><a href="https://github.com/MeremArt" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/chinemerem-ugo-23910916b/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://meremlab.substack.com" target="_blank" rel="noreferrer">Substack</a><Link href="/#contact">Contact</Link></div><p className="site-footer__copyright">© {new Date().getFullYear()} Ugo Franklin</p></footer>;
 }
 
 export default Footer;
