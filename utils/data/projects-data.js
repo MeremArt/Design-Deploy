@@ -7,7 +7,7 @@ export const projectsData = [
     problem: "Every day, millions of people overthink messages, misread emotions, and rely on friends or guess work to understand their relationships. Today's technology helps us communicate instantly but it doesn't help us understand each other.",
     architecture: "Product platform",
     status: "Private beta",
-    stack: ["Next.js", "TypeScript", "AI APIs", "PostgreSQL"],
+    stack: ["Next.js", "TypeScript", "AI APIs", "PostgreSQL","React Native","Expo","AWS"],
     highlights: ["End-to-end product ownership", "AI-assisted workflows", "Beta feedback loops"],
     caseStudy: "https://meremlab.substack.com",
     github: "",
