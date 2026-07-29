@@ -149,7 +149,7 @@ export const personalData = {
   address: "ontario, Canada",
   github: "https://github.com/MeremArt",
 
-  linkedIn: "https://www.linkedin.com/in/chinemerem-ugo-23910916b/",
+  linkedIn: "https://www.linkedin.com/in/franklin-ugo-23910916b",
   twitter: "https://x.com/merem___",
   resume: "...",
 };
