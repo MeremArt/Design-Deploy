@@ -3,7 +3,7 @@ import { HiArrowUpRight } from "react-icons/hi2";
 const entries = [
   { type: "Architecture note", title: "Designing a serverless image pipeline for low operational cost", description: "How access verification, object storage, and event-driven processing shape a dependable self-service workflow." },
   { type: "Systems diary", title: "Operating a homelab as an engineering practice", description: "What Docker, local DNS, self-hosted storage, and local models teach you about reliable systems." },
-  { type: "Product engineering", title: "Building Clarity in public", description: "An ongoing record of product decisions, AI integration, beta feedback, and the systems beneath the interface." },
+  { type: "Product engineering", title: "Building Clarity AI in public", description: "An ongoing record of product decisions, AI integration, beta feedback, and the systems beneath the interface." },
 ];
 
 function Journal() {
