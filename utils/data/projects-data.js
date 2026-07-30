@@ -37,7 +37,7 @@ export const projectsData = [
     status: "Live",
     stack: ["AWS S3", "Lambda", "SNS", "Python"],
     highlights: ["Self-service access control", "S3-triggered processing", "Designed for low cost"],
-    caseStudy: "https://meremlab.substack.com",
+    caseStudy: "https://www.linkedin.com/pulse/from-data-pipeline-experiment-free-serverless-saas-chinemerem-ugo-3clpf/?trackingId=f%2BxfVopamzFuuxprMmiprA%3D%3D",
     github: "https://github.com/MeremArt/Serverless-Image-Resizer-with-Self-Service-Access-Control",
     demo: "https://image-resizer-website.s3.ca-central-1.amazonaws.com/index.html",
   },
