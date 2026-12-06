@@ -6,7 +6,7 @@ import { awards, trackRecord } from "@/utils/data/studio";
 import FrameToSite from "./frame-to-site";
 
 const credentials = [
-  { title: "AWS Certified Solutions Architect – Associate", detail: "SAA-C03 · Score 790", featured: true },
+  { title: "AWS Certified Solutions Architect, Associate", detail: "SAA-C03 · Score 790", featured: true },
   { title: "AWS Cloud Practitioner", detail: "Score 880" },
   { title: "Microsoft Certified: Azure AI Fundamentals" },
   { title: "AI Fluency for Educators", detail: "Anthropic" },
@@ -20,7 +20,7 @@ function HeroSection() {
         <div>
           <p className="kicker">Ugo Franklin</p>
           <h1>I shoot it, build where it lives, and keep it running.</h1>
-          <p className="hero__lede">MeremLab is a one-person studio for weddings, events, brands and startups — photography, websites and AWS hosting, designed to work together. Run by Ugo Franklin, AWS Certified Solutions Architect and product engineer.</p>
+          <p className="hero__lede">MeremLab is a one-person studio for weddings, events, brands and startups: photography, websites and AWS hosting, designed to work together. Run by Ugo Franklin, AWS Certified Solutions Architect and product engineer.</p>
           <div className="hero__actions">
             <Link href="#services" className="button button--primary">See services <HiArrowDownRight /></Link>
             <Link href="#contact" className="button button--secondary">Book a call <HiArrowUpRight /></Link>

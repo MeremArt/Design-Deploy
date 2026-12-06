@@ -10,7 +10,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
   metadataBase: new URL("https://meremlab.dev"),
-  title: "MeremLab — Photography, Web & Cloud Studio",
+  title: "MeremLab | Photography, Web & Cloud Studio",
   description:
     "MeremLab is a Canadian one-person studio by Ugo Franklin: wedding, event and brand photography delivered on custom websites, with AWS hosting and care plans.",
   keywords: ["Wedding photography", "Event photography", "Web design", "Cloud Engineer", "AWS", "Serverless", "DevOps", "Infrastructure", "AI", "MeremLab"],

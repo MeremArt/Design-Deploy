@@ -9,7 +9,7 @@ function Services() {
           <p className="kicker">Services</p>
           <h2>I shoot it, build where it lives, and keep it running.</h2>
         </div>
-        <p>Photography, websites and cloud hosting from one studio — so the pictures, the site and the infrastructure actually fit together.</p>
+        <p>Photography, websites and cloud hosting from one studio, so the pictures, the site and the infrastructure actually fit together.</p>
       </div>
       <div className="process">
         {process.map((item) => <div className="process__step" key={item.step}><span>{item.step}</span><h3>{item.title}</h3><p>{item.text}</p></div>)}

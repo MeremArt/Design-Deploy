@@ -7,7 +7,7 @@ function Photography() {
       <div className="section-heading section-heading--row">
         <div>
           <p className="kicker">Photography</p>
-          <h2>Weddings, events and brands — delivered on a site, not a download link.</h2>
+          <h2>Weddings, events and brands, delivered on a site, not a download link.</h2>
         </div>
         <p>{photos.length ? "Selected work." : "The first portfolio shoots are underway. Booking for 2027 is open."}</p>
       </div>

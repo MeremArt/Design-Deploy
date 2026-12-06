@@ -126,7 +126,7 @@ export const projectsData = [
     name: "Connecting a Wallet, Illustrated",
     eyebrow: "Design · Technical illustration",
     image: "/work/backpack-wallet-illustration.png",
-    summary: "A step-by-step storytelling illustration explaining how a Backpack wallet connects to a Solana dApp — 2.6K views on X.",
+    summary: "A step-by-step storytelling illustration explaining how a Backpack wallet connects to a Solana dApp, with 2.6K views on X.",
     problem: "Make an invisible technical handshake understandable to non-developers in a single visual.",
     architecture: "Illustration · Explainer",
     status: "Published",

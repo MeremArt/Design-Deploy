@@ -12,7 +12,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const project = getProjectBySlug(slug);
-  return project ? { title: `${project.name} — MeremLab`, description: project.summary } : {};
+  return project ? { title: `${project.name} | MeremLab`, description: project.summary } : {};
 }
 
 async function ProjectPage({ params }) {

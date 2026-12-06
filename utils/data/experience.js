@@ -1,6 +1,6 @@
 export const experiences = [
   { id: "clarity", title: "Co-Founder & AI Product Engineer", company: "Clarity AI · Merova Labs", duration: "May 2026 – Present",
-    description: "Built and launched Clarity, an AI companion for understanding conversations and relationship dynamics. Led product end-to-end — UX/UI, React Native app, AI integration — and grew it to 40+ beta testers and 500+ monthly visits." },
+    description: "Built and launched Clarity, an AI companion for understanding conversations and relationship dynamics. Led product end-to-end, covering UX/UI, the React Native app and AI integration, and grew it to 40+ beta testers and 500+ monthly visits." },
   { id: "bbc", title: "Technical Instructor", company: "Black Boys Code", duration: "Sep 2025 – Present",
     description: "Taught 80+ students STEM fundamentals, creating content that makes complex concepts accessible and mentoring students on technical and professional skills." },
   { id: "decharge", title: "Product Engineer", company: "DeCharge Network", duration: "May 2024 – Apr 2025",
@@ -16,5 +16,5 @@ export const experiences = [
   { id: "genesys", title: "Frontend Developer", company: "Genesys Tech Hub", duration: "Nov 2022 – Aug 2023",
     description: "Built modular React components and REST API integrations for real-time user dashboards." },
   { id: "suzmedia", title: "Graphic Designer", company: "Suzmedia Publishing", duration: "Oct 2021 – Nov 2022",
-    description: "Designed for print and digital publishing — the visual foundation behind the studio's brand and design work." },
+    description: "Designed for print and digital publishing. It's the visual foundation behind the studio's brand and design work." },
 ];

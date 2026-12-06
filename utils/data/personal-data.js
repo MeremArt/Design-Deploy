@@ -3,7 +3,7 @@ export const personalData = {
   profile: "/merem.png",
   designation: "Cloud Engineer",
   description:
-    "My name is Ugo Franklin. I'm an AWS Certified Solutions Architect and cloud engineer who builds real infrastructure — a self-hosted Linux homelab running Docker, Nextcloud, Pi-hole, and local LLMs; serverless applications on AWS; and shipped products like Clarity. My background spans full-stack development, blockchain, and developer relations, but my focus is cloud infrastructure: designing systems that are secure, resilient, and cost-aware. I also teach kids to code at Black Boys Code. I'm open to cloud engineering and DevOps roles.",
+    "My name is Ugo Franklin. I'm an AWS Certified Solutions Architect and cloud engineer who builds real infrastructure: a self-hosted Linux homelab running Docker, Nextcloud, Pi-hole, and local LLMs; serverless applications on AWS; and shipped products like Clarity. My background spans full-stack development, blockchain, and developer relations, but my focus is cloud infrastructure: designing systems that are secure, resilient, and cost-aware. I also teach kids to code at Black Boys Code. I'm open to cloud engineering and DevOps roles.",
   email: "ugofranklin22@gmail.com",
   phone: "",
   mediumUsername: "your-medium-username",

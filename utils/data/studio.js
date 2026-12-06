@@ -1,5 +1,5 @@
 // Studio offer: services, process, awards, photography.
-// Prices are "from" prices in CAD — adjust after checking local competitors.
+// Prices are "from" prices in CAD; adjust after checking local competitors.
 
 export const services = [
   {
@@ -8,7 +8,7 @@ export const services = [
     tag: "Photo + Web",
     price: "From $3,500",
     recurring: "then $99 / year hosting",
-    summary: "Full-day coverage, then a private website for your wedding — gallery, story, and guest uploads in one link.",
+    summary: "Full-day coverage, then a private website for your wedding, with your gallery, story and guest uploads in one link.",
     includes: ["Full-day photography", "Couple's website & gallery", "1 year hosting included"],
     featured: true,
   },
@@ -25,7 +25,7 @@ export const services = [
     name: "Brand Launch",
     tag: "Brand + Photo + Web",
     price: "From $4,500",
-    summary: "Identity, team and product photos, and the website they live on — launched together, consistent from day one.",
+    summary: "Identity, team and product photos, and the website they live on, launched together and consistent from day one.",
     includes: ["Brand starter kit", "Brand photography", "Website + 3 months care"],
   },
   {
@@ -33,7 +33,7 @@ export const services = [
     name: "Startup Build",
     tag: "Product + Cloud",
     price: "From $5,000",
-    summary: "An MVP or product site built and deployed on AWS — designed to be cheap to run and easy to grow.",
+    summary: "An MVP or product site built and deployed on AWS, designed to be cheap to run and easy to grow.",
     includes: ["Web app or MVP", "AWS architecture & deploy", "Cost-aware setup"],
   },
   {
@@ -41,7 +41,7 @@ export const services = [
     name: "Care Plan",
     tag: "Ongoing",
     price: "From $99 / mo",
-    summary: "Hosting, updates, backups and small changes for any site I build — so it keeps working after launch.",
+    summary: "Hosting, updates, backups and small changes for any site I build, so it keeps working after launch.",
     includes: ["Managed hosting", "Updates & backups", "Monthly report"],
   },
 ];
@@ -55,15 +55,15 @@ export const process = [
 // Awards, wins and grants (from LinkedIn and X).
 export const awards = [
   { title: "Certificate of Recognition", detail: "Black Boys Code · 2026" },
-  { title: "Agentic Engineering Grant — HowFar", detail: "Superteam · 2026" },
-  { title: "1st place, Startup Village Nigeria — PAJ Cash", detail: "Superteam × Solana Foundation · 2025 · $2,500", featured: true },
+  { title: "Agentic Engineering Grant for HowFar", detail: "Superteam · 2026" },
+  { title: "1st place, Startup Village Nigeria for PAJ Cash", detail: "Superteam × Solana Foundation · 2025 · $2,500", featured: true },
   { title: "Grant: Technical Illustration Workshop", detail: "Solana Foundation Nigeria Grants · 2025 · $1,000" },
   { title: "3rd place, Talent Olympics", detail: "Superteam · 1 of 3 winners from 250 submissions" },
   { title: "3rd place, DevWifHat writing bounty", detail: "Superteam Nigeria · 2024" },
   { title: "6th place, Radar Local Hackathon", detail: "Superteam Nigeria · 2024" },
 ];
 
-// Proof points from LinkedIn — shown as a stats strip under the hero.
+// Proof points from LinkedIn, shown as a stats strip under the hero.
 export const trackRecord = [
   { value: "80%", label: "AWS cost cut on a serverless platform" },
   { value: "500+", label: "developers reached through Solana DevRel" },
