@@ -2,7 +2,7 @@ import Link from "next/link";
 import ThemeToggle from "./theme-toggle";
 
 const links = [
-  ["Home", "/#home"], ["Projects", "/#projects"], ["Journal", "/#journal"], ["Experience", "/#experience"], ["About", "/#about"], ["Contact", "/#contact"],
+  ["Services", "/#services"], ["Work", "/#projects"], ["Photography", "/#photography"], ["About", "/#about"], ["Journal", "/#journal"], ["Contact", "/#contact"],
 ];
 
 function Navbar() {
