@@ -112,3 +112,6 @@ button,input,textarea { font:inherit; }
 @media (max-width:760px) { .track-record { grid-template-columns:repeat(2,1fr); } }
 .project-card__visual--image { padding:0; height:220px; }.project-card__visual--image img { object-fit:cover; }
 @media (max-width:760px) { .site-nav { flex-wrap:wrap; row-gap:0; }.site-nav__links { display:flex; order:3; width:100%; gap:18px; overflow-x:auto; padding:0 0 14px; scrollbar-width:none; white-space:nowrap; }.site-nav__links::-webkit-scrollbar { display:none; } }
+.site-nav { position:sticky; top:0; z-index:50; background:color-mix(in srgb,var(--canvas) 88%,transparent); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); }
+html { scroll-padding-top:96px; }
+@media (max-width:760px) { html { scroll-padding-top:120px; } }
