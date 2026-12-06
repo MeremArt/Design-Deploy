@@ -14,7 +14,7 @@ function ProjectCard({ project, index }) {
         <ul>{project.stack.map((item) => <li key={item}>{item}</li>)}</ul>
         <div className="project-card__actions">
           <Link href={`/projects/${project.slug}`} className="text-link">Case study <HiArrowUpRight /></Link>
-          <Link href={`/projects/${project.slug}#architecture`} className="text-link">Architecture <HiRectangleStack /></Link>
+          <Link href={`/projects/${project.slug}#architecture`} className="text-link">How it works <HiRectangleStack /></Link>
           {project.github && <a href={project.github} target="_blank" rel="noreferrer" className="text-link text-link--muted">GitHub <HiCodeBracket /></a>}
         </div>
       </div>

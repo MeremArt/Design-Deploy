@@ -111,3 +111,4 @@ button,input,textarea { font:inherit; }
 .track-record span { color:var(--muted); font-size:.8rem; line-height:1.4; }
 @media (max-width:760px) { .track-record { grid-template-columns:repeat(2,1fr); } }
 .project-card__visual--image { padding:0; height:220px; }.project-card__visual--image img { object-fit:cover; }
+@media (max-width:760px) { .site-nav { flex-wrap:wrap; row-gap:0; }.site-nav__links { display:flex; order:3; width:100%; gap:18px; overflow-x:auto; padding:0 0 14px; scrollbar-width:none; white-space:nowrap; }.site-nav__links::-webkit-scrollbar { display:none; } }

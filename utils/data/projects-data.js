@@ -1,6 +1,9 @@
 export const projectsData = [
   {
     slug: "clarity",
+    built: "Designed and built the React Native and Expo mobile app end to end \u2014 UX/UI, AI-powered conversation analysis, voice interaction, and the AWS backend \u2014 then ran the beta program.",
+    flow: ["Conversation", "AI analysis", "Insight", "Reflection"],
+    results: ["40+ beta testers across mobile platforms", "500+ monthly website visits from early outreach", "Full product owned from concept to deployment"],
     name: "Clarity",
     eyebrow: "Product engineering · AI",
     summary: "AI-powered relationship intelligence that helps users recognize communication patterns, reflect on conversations, and make more intentional relationship decisions.",
@@ -15,6 +18,9 @@ export const projectsData = [
   },
   {
     slug: "paj-cash",
+    built: "Joined when the founder shared the vision and led development of the first version. Built the MVP from the ground up in about two months and put it in front of real users fast.",
+    flow: ["Idea", "MVP", "Early users", "Funding"],
+    results: ["MVP shipped in about two months", "100+ early users", "1st place and a $2,500 grant at Startup Village Nigeria (Superteam \u00d7 Solana Foundation, March 2025)"],
     name: "PAJ Cash",
     eyebrow: "Startup · Fintech · 1st place",
     summary: "Built the MVP in two months, reached 100+ early users, and won 1st place at Startup Village Nigeria.",
@@ -29,6 +35,9 @@ export const projectsData = [
   },
   {
     slug: "smart-camera-notifications",
+    built: "Wired a Raspberry Pi camera to AWS: motion events trigger Lambda functions that publish SNS notifications, with CloudWatch for visibility and Terraform for the whole stack.",
+    flow: ["Camera", "Lambda", "SNS", "Phone"],
+    results: ["No servers to maintain", "Infrastructure fully in Terraform", "Running in production"],
     name: "DishWatch",
     eyebrow: "Cloud infrastructure · Serverless",
     summary: "Event-driven AWS infrastructure that detects motion and sends timely notifications without a server to maintain.",
@@ -43,6 +52,9 @@ export const projectsData = [
   },
   {
     slug: "serverless-image-resizer",
+    built: "Built an S3-triggered pipeline: users are verified, uploads fire Lambda to resize images, and optimized assets are delivered automatically \u2014 all serverless.",
+    flow: ["Upload", "Verify", "Resize", "Deliver"],
+    results: ["Self-service access control", "Designed to cost almost nothing at rest", "Live demo available"],
     name: "Serverless Image Resizer",
     eyebrow: "AWS · Self-service infrastructure",
     summary: "A self-service image pipeline that verifies access, processes uploads, and delivers optimized assets automatically.",
@@ -57,6 +69,9 @@ export const projectsData = [
   },
   {
     slug: "meremlab-homelab",
+    built: "Runs a Raspberry Pi and Linux homelab with Docker, Nextcloud, Pi-hole and Ollama \u2014 a hands-on environment for self-hosting and local AI.",
+    flow: ["Hardware", "Linux", "Docker", "Services"],
+    results: ["Private cloud storage and DNS filtering", "Local LLM experiments with Ollama", "Documented operations"],
     name: "MeremLab Homelab",
     eyebrow: "Self-hosting · Infrastructure",
     summary: "A self-hosted Linux environment for learning, operating services, and experimenting with private AI workloads.",
@@ -71,6 +86,9 @@ export const projectsData = [
   },
   {
     slug: "decharge",
+    built: "Built reusable UI components and the smart contracts behind USDC payment gateways for EV charging stations, plus shareable payment links drivers can use instantly.",
+    flow: ["Driver", "Payment link", "USDC", "Charger"],
+    results: ["Payments for real EV charging stations", "Reusable components across the product", "Decentralized protocols connected to real-world hardware"],
     name: "DeCharge",
     eyebrow: "Startup · Payments",
     summary: "USDC payment gateways and shareable payment links for real EV charging stations.",
@@ -85,6 +103,9 @@ export const projectsData = [
   },
   {
     slug: "ribh",
+    built: "Built the React and TypeScript frontend of a Twitter-integrated store, integrating secure blockchain APIs so buyers could pay in Solana USDC.",
+    flow: ["Tweet", "Store", "USDC checkout", "Order"],
+    results: ["Platform launched", "Social-first checkout", "Secure blockchain integration"],
     name: "Ribh",
     eyebrow: "Startup · E-commerce",
     summary: "A Twitter-integrated e-commerce platform with Solana USDC payment processing.",
@@ -99,6 +120,9 @@ export const projectsData = [
   },
   {
     slug: "backpack-wallet-illustration",
+    built: "Drew a single storytelling illustration that walks through each step \u2014 clicking Connect, the wallet prompt, approval, and the public key reaching the dApp \u2014 in plain language.",
+    flow: ["Click", "Prompt", "Approve", "Connected"],
+    results: ["2.6K views on X", "Led to a $1,000 grant to host a technical illustration workshop", "Shows how I explain complex tech visually"],
     name: "Connecting a Wallet, Illustrated",
     eyebrow: "Design · Technical illustration",
     image: "/work/backpack-wallet-illustration.png",

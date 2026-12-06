@@ -57,7 +57,7 @@ export const awards = [
   { title: "Certificate of Recognition", detail: "Black Boys Code · 2026" },
   { title: "Agentic Engineering Grant — HowFar", detail: "Superteam · 2026" },
   { title: "1st place, Startup Village Nigeria — PAJ Cash", detail: "Superteam × Solana Foundation · 2025 · $2,500", featured: true },
-  { title: "Grant: Technical Illustration Workshop", detail: "Solana Foundation Nigeria Grants · $1,000" },
+  { title: "Grant: Technical Illustration Workshop", detail: "Solana Foundation Nigeria Grants · 2025 · $1,000" },
   { title: "3rd place, Talent Olympics", detail: "Superteam · 1 of 3 winners from 250 submissions" },
   { title: "3rd place, DevWifHat writing bounty", detail: "Superteam Nigeria · 2024" },
   { title: "6th place, Radar Local Hackathon", detail: "Superteam Nigeria · 2024" },
