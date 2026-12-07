@@ -20,7 +20,9 @@ function HeroSection() {
         <div>
           <p className="kicker">Ugo Franklin</p>
           <h1>Make your brand impossible to scroll past.</h1>
-          <p className="hero__lede">I photograph it, build the website it lives on, and keep it online. Branding, content and web for ambitious businesses and unforgettable events, from one studio. Run by Ugo Franklin, AWS Certified Solutions Architect.</p>
+          <p className="hero__lede">We create the visuals people notice, the digital experiences they remember, and the technology that keeps it all running.</p>
+          <p className="hero__sub">Branding, photography, film and web &amp; app development for ambitious businesses and unforgettable events.</p>
+          <ul className="hero__pillars">{["Branding", "Photography & Film", "Web Development", "Cloud & Infrastructure"].map((pillar) => <li key={pillar}>{pillar}</li>)}</ul>
           <div className="hero__actions">
             <Link href="#services" className="button button--primary">See services <HiArrowDownRight /></Link>
             <Link href="#contact" className="button button--secondary">Book a call <HiArrowUpRight /></Link>

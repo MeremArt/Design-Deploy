@@ -147,3 +147,8 @@ html { scroll-padding-top:96px; }
 .photo-grid { align-items:start; }
 .photo-slot small { position:absolute; top:18px; right:18px; color:var(--muted); font-size:.68rem; font-weight:600; opacity:.8; }
 @media (max-width:760px) { .photo-tile--wide { grid-column:1 / -1; } }
+.hero__sub { max-width:600px; margin:16px 0 0; color:var(--muted); font-size:.95rem; line-height:1.6; }
+.hero__pillars { display:flex; flex-wrap:wrap; gap:8px; padding:0; margin:22px 0 0; list-style:none; }
+.hero__pillars li { padding:7px 12px; border:1px solid var(--line); border-radius:999px; background:var(--surface); font-size:.78rem; font-weight:650; }
+.hero__sub, .hero__pillars { animation:rise-in .9s cubic-bezier(.2,.7,.2,1) both; } .hero__sub { animation-delay:.36s; } .hero__pillars { animation-delay:.4s; }
+@media (prefers-reduced-motion: reduce) { .hero__sub, .hero__pillars { animation:none; } }
