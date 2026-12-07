@@ -8,7 +8,7 @@ export const services = [
     tag: "Photo + Web",
     price: "From $3,500",
     recurring: "then $99 / year hosting",
-    summary: "Full-day coverage, then a private website for your wedding, with your gallery, story and guest uploads in one link.",
+    summary: "Your wedding gets its own website, not a download link. Full-day coverage, a private gallery your guests can actually find, and your story in one place.",
     includes: ["Full-day photography", "Couple's website & gallery", "1 year hosting included"],
     featured: true,
   },
