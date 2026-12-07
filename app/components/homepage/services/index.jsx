@@ -7,7 +7,7 @@ function Services() {
       <div className="section-heading section-heading--row">
         <div>
           <p className="kicker">Services</p>
-          <h2>I shoot it, build where it lives, and keep it running.</h2>
+          <h2>Shoot. Build. Host.</h2>
         </div>
         <p>Photography, websites and cloud hosting from one studio, so the pictures, the site and the infrastructure actually fit together.</p>
       </div>

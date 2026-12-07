@@ -19,8 +19,8 @@ function HeroSection() {
       <div className="hero__grid">
         <div>
           <p className="kicker">Ugo Franklin</p>
-          <h1>I shoot it, build where it lives, and keep it running.</h1>
-          <p className="hero__lede">MeremLab is a one-person studio for weddings, events, brands and startups: photography, websites and AWS hosting, designed to work together. Run by Ugo Franklin, AWS Certified Solutions Architect and product engineer.</p>
+          <h1>Make your brand impossible to scroll past.</h1>
+          <p className="hero__lede">I photograph it, build the website it lives on, and keep it online. Branding, content and web for ambitious businesses and unforgettable events, from one studio. Run by Ugo Franklin, AWS Certified Solutions Architect.</p>
           <div className="hero__actions">
             <Link href="#services" className="button button--primary">See services <HiArrowDownRight /></Link>
             <Link href="#contact" className="button button--secondary">Book a call <HiArrowUpRight /></Link>
