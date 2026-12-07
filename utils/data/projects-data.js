@@ -18,6 +18,9 @@ export const projectsData = [
   },
   {
     slug: "paj-cash",
+    image: "/work/paj-cash-startup-village.webp",
+    imageAlt: "Accepting the $2,500 PAJ Cash grant at Startup Village Nigeria, March 2025",
+    imageSize: [1102, 1106],
     built: "Joined when the founder shared the vision and led development of the first version. Built the MVP from the ground up in about two months and put it in front of real users fast.",
     flow: ["Idea", "MVP", "Early users", "Funding"],
     results: ["MVP shipped in about two months", "100+ early users", "1st place and a $2,500 grant at Startup Village Nigeria (Superteam \u00d7 Solana Foundation, March 2025)"],
