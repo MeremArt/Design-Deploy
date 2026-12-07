@@ -73,5 +73,7 @@ export const trackRecord = [
 
 // Photography is coming once the gear arrives. Add images to /public/photography
 // and list them here: { src: "/photography/x.jpg", alt: "...", category: "Events" }.
-export const photos = [];
+export const photos = [
+  { src: "/work/backpack-wallet-illustration.png", alt: "Technical illustration of connecting a Backpack wallet to a Solana dApp", category: "Illustration", width: 1179, height: 666, wide: true },
+];
 export const photoCategories = ["Weddings", "Events", "Brand & Product", "Portraits"];
