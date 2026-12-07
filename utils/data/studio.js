@@ -17,7 +17,7 @@ export const services = [
     name: "Event Recap",
     tag: "Photo + Web",
     price: "From $1,200",
-    summary: "Coverage for launches, conferences and team events, delivered as a shareable recap page for attendees and sponsors.",
+    summary: "Your event doesn't end when the lights go off. Coverage plus a recap page attendees and sponsors actually share, delivered in 72 hours.",
     includes: ["Event photography", "Recap page", "Fast 72h delivery"],
   },
   {
@@ -25,7 +25,7 @@ export const services = [
     name: "Brand Launch",
     tag: "Brand + Photo + Web",
     price: "From $4,500",
-    summary: "Identity, team and product photos, and the website they live on, launched together and consistent from day one.",
+    summary: "Launch looking like you've been around for years. Identity, photos and website made together, so everything matches from day one.",
     includes: ["Brand starter kit", "Brand photography", "Website + 3 months care"],
   },
   {
@@ -33,7 +33,7 @@ export const services = [
     name: "Startup Build",
     tag: "Product + Cloud",
     price: "From $5,000",
-    summary: "An MVP or product site built and deployed on AWS, designed to be cheap to run and easy to grow.",
+    summary: "Ship your MVP without the cloud bill surprise. Built and deployed on AWS by a certified architect, ready to grow when you do.",
     includes: ["Web app or MVP", "AWS architecture & deploy", "Cost-aware setup"],
   },
   {
@@ -41,7 +41,7 @@ export const services = [
     name: "Care Plan",
     tag: "Ongoing",
     price: "From $99 / mo",
-    summary: "Hosting, updates, backups and small changes for any site I build, so it keeps working after launch.",
+    summary: "Your site, always up and never your problem. Hosting, updates, backups and small changes handled every month.",
     includes: ["Managed hosting", "Updates & backups", "Monthly report"],
   },
 ];
