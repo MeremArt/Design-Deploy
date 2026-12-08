@@ -14,7 +14,7 @@ export const projectsData = [
     highlights: ["End-to-end product ownership", "AI-assisted workflows", "Beta feedback loops"],
     caseStudy: "https://meremlab.substack.com",
     github: "",
-    demo: "",
+    demo: "https://www.useclarity.xyz/",
   },
   {
     slug: "paj-cash",
