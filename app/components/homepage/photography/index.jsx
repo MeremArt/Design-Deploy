@@ -11,7 +11,7 @@ function Photography() {
           <p className="kicker">Photography &amp; illustration</p>
           <h2>Weddings, events and brands, delivered on a site, not a download link.</h2>
         </div>
-        <p>The first portfolio shoots are underway and booking for 2027 is open. Until then, here is how I tell stories visually.</p>
+        <p>The first portfolio shoots are underway and booking for 2027 is open. Until then, here is how we tell stories visually.</p>
       </div>
       <div className="photo-grid">
         {photos.map((photo) => (

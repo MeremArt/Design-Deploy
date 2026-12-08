@@ -1,5 +1,5 @@
 // Signature animation: a camera viewfinder focuses, captures,
-// then unfolds into a browser window: "I shoot it, then build where it lives."
+// then unfolds into a browser window: "We shoot it, then build where it lives."
 // Pure CSS (see .f2s in globals.scss); static under prefers-reduced-motion.
 function FrameToSite() {
   return (
