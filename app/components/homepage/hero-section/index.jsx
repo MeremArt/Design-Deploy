@@ -12,6 +12,8 @@ const credentials = [
   { title: "AI Fluency for Educators", detail: "Anthropic" },
 ];
 
+const bookingUrl = process.env.NEXT_PUBLIC_BOOKING_URL;
+
 function HeroSection() {
   return (
     <section className="hero section-shell" id="home">
@@ -25,7 +27,7 @@ function HeroSection() {
           <ul className="hero__pillars">{["Branding", "Photography & Film", "Web Development", "Cloud & Infrastructure"].map((pillar) => <li key={pillar}>{pillar}</li>)}</ul>
           <div className="hero__actions">
             <Link href="#services" className="button button--primary">See services <HiArrowDownRight /></Link>
-            <Link href="#contact" className="button button--secondary">Book a call <HiArrowUpRight /></Link>
+            {bookingUrl ? <a href={bookingUrl} target="_blank" rel="noreferrer" className="button button--secondary">Book a call <HiArrowUpRight /></a> : <Link href="#contact" className="button button--secondary">Book a call <HiArrowUpRight /></Link>}
           </div>
           <div className="hero__socials" aria-label="Social links">
             <a href="https://github.com/MeremArt" target="_blank" rel="noreferrer" aria-label="GitHub"><BsGithub /></a>

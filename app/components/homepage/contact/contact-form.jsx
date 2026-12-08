@@ -21,7 +21,7 @@ function ContactForm() {
       const response = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...form, recaptchaToken }) });
       const result = await response.json();
       if (!response.ok) throw new Error(result.message || "Unable to send your message.");
-      toast.success("Message sent. I’ll be in touch soon.");
+      toast.success("Message sent. We’ll be in touch soon.");
       setForm({ name: "", email: "", message: "" });
     } catch (error) { toast.error(error.message); } finally { setLoading(false); }
   }
