@@ -5,15 +5,16 @@ import "react-toastify/dist/ReactToastify.css";
 import Footer from "./components/footer";
 import ScrollToTop from "./components/helper/scroll-to-top";
 import Navbar from "./components/navbar";
+import Motion from "./components/helper/motion";
 import "./css/globals.scss";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
   metadataBase: new URL("https://meremlab.dev"),
-  title: "MeremLab — Ugo Franklin, Cloud Engineer",
+  title: "MeremLab | Photography, Web & Cloud Studio",
   description:
-    "MeremLab is the engineering publication of Ugo Franklin, an AWS Certified Solutions Architect building reliable cloud infrastructure, AI products, and self-hosted systems.",
-  keywords: ["Cloud Engineer", "AWS", "Serverless", "DevOps", "Infrastructure", "AI", "MeremLab"],
+    "MeremLab is a Canadian one-person studio by Ugo Franklin: wedding, event and brand photography delivered on custom websites, with AWS hosting and care plans.",
+  keywords: ["Wedding photography", "Event photography", "Web design", "Cloud Engineer", "AWS", "Serverless", "DevOps", "Infrastructure", "AI", "MeremLab"],
 };
 
 export default function RootLayout({ children }) {
@@ -32,6 +33,7 @@ export default function RootLayout({ children }) {
           <Navbar />
           {children}
           <ScrollToTop />
+          <Motion />
         </main>
         <Footer />
       </body>

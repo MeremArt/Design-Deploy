@@ -1,10 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 import { HiArrowUpRight, HiCodeBracket, HiRectangleStack } from "react-icons/hi2";
 
 function ProjectCard({ project, index }) {
   return (
     <article className="project-card">
-      <div className="project-card__visual" aria-hidden="true"><span>0{index + 1}</span><div /><div /><div /></div>
+      {project.image ? <div className="project-card__visual project-card__visual--image"><Image src={project.image} alt={project.imageAlt || project.name} fill style={{ objectPosition: "center 22%" }} sizes="(max-width: 760px) 100vw, 600px" /></div> : <div className="project-card__visual" aria-hidden="true"><span>{String(index + 1).padStart(2, "0")}</span><div /><div /><div /></div>}
       <div className="project-card__content">
         <p className="project-card__eyebrow">{project.eyebrow}</p>
         <h3>{project.name}</h3>

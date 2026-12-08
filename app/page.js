@@ -6,15 +6,19 @@ import HeroSection from "./components/homepage/hero-section";
 import Journal from "./components/homepage/journal";
 import Projects from "./components/homepage/projects";
 import Skills from "./components/homepage/skills";
+import Services from "./components/homepage/services";
+import Photography from "./components/homepage/photography";
 
 export default async function Home() {
   return (
     <div suppressHydrationWarning>
       <HeroSection />
+      <Services />
+      <Projects />
+      <Photography />
       <AboutSection />
       <Experience />
       <Skills />
-      <Projects />
       <Journal />
       <ContactSection />
     </div>

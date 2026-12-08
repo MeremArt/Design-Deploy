@@ -104,7 +104,7 @@ async function sendEmail(payload, message) {
   const { name, email, message: userMessage } = payload;
   
   const mailOptions = {
-    from: "Portfolio", 
+    from: `"MeremLab site" <${process.env.EMAIL_ADDRESS}>`, 
     to: process.env.EMAIL_ADDRESS, 
     subject: `New Message From ${name.replace(/[\r\n]/g, '')}`,
     text: message, 
@@ -137,7 +137,7 @@ export async function POST(request) {
     const token = process.env.TELEGRAM_BOT_TOKEN;
     const chat_id = process.env.TELEGRAM_CHAT_ID;
 
-    if (!token || !chat_id || !process.env.EMAIL_ADDRESS || !process.env.GMAIL_PASSKEY) {
+    if (!process.env.EMAIL_ADDRESS || !process.env.GMAIL_PASSKEY) {
       return NextResponse.json({
         success: false,
         message: 'Contact service is not configured.',
@@ -146,13 +146,11 @@ export async function POST(request) {
 
     const message = `New message from ${name}\n\nEmail: ${email}\n\nMessage:\n\n${userMessage}\n\n`;
 
-    // Send Telegram message
-    const telegramSuccess = await sendTelegramMessage(token, chat_id, message);
-
-    // Send email
+    // Email is required; Telegram is an optional extra ping when configured.
     const emailSuccess = await sendEmail(payload, message);
+    if (token && chat_id) await sendTelegramMessage(token, chat_id, message);
 
-    if (telegramSuccess && emailSuccess) {
+    if (emailSuccess) {
       return NextResponse.json({
         success: true,
         message: 'Message and email sent successfully!',
