@@ -12,7 +12,14 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const project = getProjectBySlug(slug);
-  return project ? { title: `${project.name} | MeremLab`, description: project.summary } : {};
+  if (!project) return {};
+  const url = `/projects/${project.slug}`;
+  return {
+    title: `${project.name} case study`,
+    description: project.summary,
+    alternates: { canonical: url },
+    openGraph: { type: "article", url, title: `${project.name} case study | MeremLab`, description: project.summary, ...(project.image ? { images: [project.image] } : {}) },
+  };
 }
 
 async function ProjectPage({ params }) {
