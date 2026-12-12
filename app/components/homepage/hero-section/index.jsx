@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BsGithub, BsLinkedin } from "react-icons/bs";
 import { HiArrowDownRight, HiArrowUpRight, HiOutlineEnvelope } from "react-icons/hi2";
-import { SiSubstack } from "react-icons/si";
+import { SiSubstack, SiYoutube } from "react-icons/si";
 import { awards, trackRecord } from "@/utils/data/studio";
 import FrameToSite from "./frame-to-site";
 
@@ -33,6 +33,7 @@ function HeroSection() {
             <a href="https://github.com/MeremArt" target="_blank" rel="noreferrer" aria-label="GitHub"><BsGithub /></a>
             <a href="https://www.linkedin.com/in/franklin-ugo-23910916b/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><BsLinkedin /></a>
             <a href="https://meremlab.substack.com" target="_blank" rel="noreferrer" aria-label="Substack"><SiSubstack /></a>
+            <a href="https://www.youtube.com/channel/UCn79XFs0TL-DiSfL5Dhfzbw" target="_blank" rel="noreferrer" aria-label="YouTube"><SiYoutube /></a>
             <a href="mailto:ugofranklin22@gmail.com" aria-label="Email"><HiOutlineEnvelope /></a>
           </div>
         </div>
