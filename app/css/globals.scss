@@ -152,3 +152,10 @@ html { scroll-padding-top:96px; }
 .hero__pillars li { padding:7px 12px; border:1px solid var(--line); border-radius:999px; background:var(--surface); font-size:.78rem; font-weight:650; }
 .hero__sub, .hero__pillars { animation:rise-in .9s cubic-bezier(.2,.7,.2,1) both; } .hero__sub { animation-delay:.36s; } .hero__pillars { animation-delay:.4s; }
 @media (prefers-reduced-motion: reduce) { .hero__sub, .hero__pillars { animation:none; } }
+
+// Back-to-top button: matches the site's surface/line/accent system.
+.scroll-top { position:fixed; right:24px; bottom:28px; z-index:50; display:grid; width:44px; height:44px; place-items:center; border:1px solid var(--line); border-radius:50%; background:color-mix(in srgb,var(--surface) 85%,transparent); color:var(--ink); backdrop-filter:blur(10px); opacity:0; pointer-events:none; transform:translateY(8px); transition:opacity .25s ease, transform .25s ease, border-color .2s ease, color .2s ease; cursor:pointer; }
+.scroll-top.is-visible { opacity:1; pointer-events:auto; transform:none; }
+.scroll-top:hover { border-color:var(--accent); color:var(--accent); transform:translateY(-2px); }
+.scroll-top svg { width:18px; height:18px; }
+@media (prefers-reduced-motion: reduce) { .scroll-top { transition:none; } }
